@@ -7,7 +7,7 @@ notas = {
     "Ana": [7, 9, 10],
     "Jose":[]
 }
-
+#Holaaa
 while True:
     print(notas)
     print("1. Imprimir promedio de cada estudiante")
